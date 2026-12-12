@@ -87,9 +87,9 @@ def start_supervisor():
 def view_logs():
     for name in ("supervisor.log", "bridge.log", "worker.log"):
         path = BASE / "logs" / name
-        print("\\n--- " + name + " ---")
+        print("\n--- " + name + " ---")
         if path.is_file():
-            print("\\n".join(path.read_text(errors="replace").splitlines()[-25:]))
+            print("\n".join(path.read_text(errors="replace").splitlines()[-25:]))
         else:
             print("(not created yet)")
 
