@@ -1,7 +1,7 @@
 {
   "supabase_url": "https://YOUR_PROJECT_REF.supabase.co",
-  "supabase_publishable_key": "sb_publishable_REPLACE_WITH_YOUR_PROJECT_KEY",
-  "relay_token": "SET_A_RANDOM_32_BYTE_OR_LONGER_TOKEN",
+  "supabase_publishable_key": "YOUR_SUPABASE_PUBLISHABLE_KEY",
+  "relay_token": "PASTE_YOUR_UNIQUE_RELAY_TOKEN_HERE",
   "bridge_token": "GENERATE_LOCALLY_DURING_SETUP",
   "device_id": "GENERATE_LOCALLY_DURING_SETUP",
   "device_name": "My Termux device",
