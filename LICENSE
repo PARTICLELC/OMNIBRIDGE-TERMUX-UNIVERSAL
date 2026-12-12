@@ -1,17 +1,59 @@
-MIT License
+PARTICLE LC PUBLIC NON-COMMERCIAL USE LICENSE
+Copyright (c) 2026 PARTICLE LC. All rights reserved.
 
-Copyright (c) 2026 OMNIBRIDGE contributors
+1. OWNERSHIP
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+OMNIBRIDGE TERMUX, including its source code, documentation, setup materials,
+branding, and associated project materials, was created by and remains the
+exclusive property of PARTICLE LC ("Owner"). Making this repository publicly
+available does not transfer ownership, dedicate the project to the public
+domain, or grant rights except those expressly stated in this License.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. PERMITTED NON-COMMERCIAL USE
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+The Owner grants every person a worldwide, non-exclusive, royalty-free,
+revocable permission to access, run, use, make copies of, and redistribute
+unaltered copies of this project solely for lawful, non-commercial purposes,
+subject to all conditions in this License.
+
+Redistribution is permitted only if each copy includes:
+(a) this complete License;
+(b) the PARTICLE LC copyright and ownership notices; and
+(c) a clear statement that PARTICLE LC is the creator and owner.
+
+3. RESTRICTIONS
+
+Without prior written authorization from PARTICLE LC, you may not:
+(a) use this project or any part of it for commercial purposes;
+(b) sell, rent, lease, sublicense, or otherwise commercially exploit it;
+(c) include it in a paid product, paid service, or commercial offering;
+(d) remove, obscure, or alter ownership, copyright, or license notices;
+(e) claim authorship, ownership, or endorsement by PARTICLE LC; or
+(f) publish modified or derivative versions as PARTICLE LC's project.
+
+4. NO OWNERSHIP TRANSFER
+
+All rights not expressly granted remain with PARTICLE LC. Permission to use,
+copy, or redistribute under this License does not convey any ownership
+interest, trademark rights, or other intellectual property rights.
+
+5. TERMINATION
+
+Permission under this License terminates automatically if you violate its
+terms. Upon termination, you must stop using and distributing the project
+unless and until PARTICLE LC provides written reinstatement.
+
+6. DISCLAIMER
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, PARTICLE LC SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE PROJECT OR
+THE USE OR OTHER DEALINGS IN THE PROJECT.
+
+7. CONTACT AND COMMERCIAL PERMISSION
+
+Requests for commercial use or other permissions beyond this License must be
+made to PARTICLE LC and approved in writing by an authorized representative
+of PARTICLE LC.
