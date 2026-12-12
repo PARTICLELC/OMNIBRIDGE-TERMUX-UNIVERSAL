@@ -63,6 +63,14 @@ def view_handbook():
     else:
         print(path.read_text(encoding="utf-8"))
 
+def view_activation():
+    path = BASE / "docs" / "ACTIVATION.md"
+    pager = shutil.which("less") or shutil.which("more")
+    if pager:
+        subprocess.run([pager, str(path)], check=False)
+    else:
+        print(path.read_text(encoding="utf-8"))
+
 def start_bridge():
     logdir = BASE / "logs"
     logdir.mkdir(exist_ok=True)
@@ -96,7 +104,7 @@ def view_logs():
 def main():
     actions = {"1": setup, "2": diagnostics, "3": view_handbook,
                "4": start_bridge, "5": start_worker, "6": start_supervisor,
-               "7": view_logs}
+               "7": view_logs, "8": view_activation}
     while True:
         print("\nOMNIBRIDGE TERMUX — UNIVERSAL CONTROL")
         print("1  Configure this installation")
@@ -106,6 +114,7 @@ def main():
         print("5  Start Supabase worker")
         print("6  Start 24-hour supervisor")
         print("7  View service logs")
+        print("8  Read ChatGPT activation package")
         print("0  Exit")
         choice = input("Select: ").strip()
         if choice == "0":
