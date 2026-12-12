@@ -19,5 +19,16 @@ PY
 else
   echo "Existing config.json preserved."
 fi
+python - <<'PY'
+import json
+from pathlib import Path
+p = Path("config.json")
+c = json.loads(p.read_text())
+root = Path(c["workspace_root"]).expanduser()
+root.mkdir(parents=True, exist_ok=True)
+c["workspace_root"] = str(root)
+p.write_text(json.dumps(c, indent=2) + "\\n")
+p.chmod(0o600)
+PY
 mkdir -p logs run
 echo "Setup complete. Review docs/SETUP_A_TO_Z.md."
