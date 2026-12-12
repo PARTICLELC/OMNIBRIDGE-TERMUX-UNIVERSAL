@@ -28,7 +28,7 @@ Keep the project URL and publishable key for local client configuration. Never p
 
 ## 4. Apply the schema
 
-Apply `supabase/migrations/001_omnibridge.sql` in the new project's SQL editor or migration workflow. It creates:
+Apply `supabase/migrations/20261212000000_omnibridge.sql` in the new project's SQL editor or migration workflow. It creates:
 - `omnibridge_jobs`
 - `omnibridge_devices`
 - `omnibridge_device_events`
