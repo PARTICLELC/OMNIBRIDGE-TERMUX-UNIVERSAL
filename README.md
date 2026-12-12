@@ -15,14 +15,14 @@ Each deployment owns its Supabase project, relay token, device registry, and loc
 - `connection_menu.py` — setup, diagnostics, service start/stop, and handbook menu.
 - `setup_termux.sh` — Termux prerequisites and local configuration bootstrap.
 - `supabase/functions/omnibridge-relay/index.ts` — self-hosted relay Edge Function.
-- `supabase/migrations/001_omnibridge.sql` — queue, device registry, audit table, and queue RPCs.
+- `supabase/migrations/20261212000000_omnibridge.sql` — queue, device registry, audit table, and queue RPCs.
 - `docs/ACTIVATION.md` — paste-in ChatGPT activation package.
 - `docs/SETUP_A_TO_Z.md` — universal setup handbook.
 
 ## Quick start
 
 1. Create a dedicated Supabase project.
-2. Apply `supabase/migrations/001_omnibridge.sql`.
+2. Apply `supabase/migrations/20261212000000_omnibridge.sql`.
 3. Set Edge Function secrets: `OMNIBRIDGE_RELAY_TOKEN` and `SUPABASE_SERVICE_ROLE_KEY` (or `SUPABASE_SECRET_KEYS`).
 4. Deploy `supabase/functions/omnibridge-relay/index.ts` as `omnibridge-relay`. Set platform JWT verification to false because this function validates its own relay bearer token.
 5. In Termux, clone this repository and run `bash setup_termux.sh`.
