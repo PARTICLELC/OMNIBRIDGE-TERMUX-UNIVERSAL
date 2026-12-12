@@ -33,7 +33,9 @@ def setup():
         value = input(f"{prompt} [{cfg.get(key,'')}]: ").strip()
         if value:
             cfg[key] = value
-    cfg["workspace_root"] = str(Path(cfg["workspace_root"]).expanduser())
+    root = Path(cfg["workspace_root"]).expanduser()
+    root.mkdir(parents=True, exist_ok=True)
+    cfg["workspace_root"] = str(root)
     if not cfg.get("bridge_token") or cfg["bridge_token"] == "GENERATE_LOCALLY_DURING_SETUP":
         cfg["bridge_token"] = secrets.token_urlsafe(48)
     if not cfg.get("device_id") or cfg["device_id"] == "GENERATE_LOCALLY_DURING_SETUP":
