@@ -48,7 +48,7 @@ def diagnostics():
     print("Device ID:", cfg.get("device_id"))
     print("Workspace:", Path(cfg["workspace_root"]).expanduser())
     for key in ("supabase_url", "supabase_publishable_key", "relay_token", "bridge_token"):
-        print(key + ":", "SET" if cfg.get(key) and "REPLACE" not in str(cfg[key]) else "MISSING")
+        print(key + ":", "SET" if cfg.get(key) and not any(mark in str(cfg[key]) for mark in ("REPLACE", "YOUR_", "PASTE_")) else "MISSING")
     try:
         from relay_worker import local
         print("Local bridge:", local(cfg, "/status").get("status", "UNKNOWN"))
