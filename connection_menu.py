@@ -81,9 +81,22 @@ def start_worker():
                                 stdout=log, stderr=log, start_new_session=True)
     print("Worker process started; PID", proc.pid)
 
+def start_supervisor():
+    subprocess.run(["bash", str(BASE / "start.sh")], cwd=BASE, check=True)
+
+def view_logs():
+    for name in ("supervisor.log", "bridge.log", "worker.log"):
+        path = BASE / "logs" / name
+        print("\\n--- " + name + " ---")
+        if path.is_file():
+            print("\\n".join(path.read_text(errors="replace").splitlines()[-25:]))
+        else:
+            print("(not created yet)")
+
 def main():
     actions = {"1": setup, "2": diagnostics, "3": view_handbook,
-               "4": start_bridge, "5": start_worker}
+               "4": start_bridge, "5": start_worker, "6": start_supervisor,
+               "7": view_logs}
     while True:
         print("\nOMNIBRIDGE TERMUX — UNIVERSAL CONTROL")
         print("1  Configure this installation")
@@ -91,6 +104,8 @@ def main():
         print("3  Read complete A-to-Z handbook")
         print("4  Start local bridge")
         print("5  Start Supabase worker")
+        print("6  Start 24-hour supervisor")
+        print("7  View service logs")
         print("0  Exit")
         choice = input("Select: ").strip()
         if choice == "0":
