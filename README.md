@@ -14,6 +14,7 @@ Each deployment owns its Supabase project, relay token, device registry, and loc
 - `relay_worker.py` — Supabase relay poller and job dispatcher.
 - `connection_menu.py` — setup, diagnostics, service start/stop, and handbook menu.
 - `setup_termux.sh` — Termux prerequisites and local configuration bootstrap.
+- `omnibridge_supervisor.sh`, `start.sh`, `stop.sh` — optional persistent worker/bridge supervision.
 - `supabase/functions/omnibridge-relay/index.ts` — self-hosted relay Edge Function.
 - `supabase/migrations/20261212000000_omnibridge.sql` — queue, device registry, audit table, and queue RPCs.
 - `docs/ACTIVATION.md` — paste-in ChatGPT activation package.
@@ -27,7 +28,7 @@ Each deployment owns its Supabase project, relay token, device registry, and loc
 4. Deploy `supabase/functions/omnibridge-relay/index.ts` as `omnibridge-relay`. Set platform JWT verification to false because this function validates its own relay bearer token.
 5. In Termux, clone this repository and run `bash setup_termux.sh`.
 6. Configure `config.json` locally. Never commit it.
-7. Run `python bridge_server.py` and `python relay_worker.py` in separate sessions.
+7. Run `bash start.sh` to start the supervised bridge and worker, or run the two Python processes in separate sessions.
 8. Connect ChatGPT to the same Supabase project and paste `docs/ACTIVATION.md`.
 
 See [the full handbook](docs/SETUP_A_TO_Z.md).
