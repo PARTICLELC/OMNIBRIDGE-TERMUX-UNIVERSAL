@@ -16,7 +16,7 @@ def load_config():
         raise RuntimeError("config.json missing; run setup_termux.sh")
     cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     required = ("supabase_url", "supabase_publishable_key", "relay_token", "bridge_token", "device_id")
-    missing = [key for key in required if not cfg.get(key) or "REPLACE" in str(cfg.get(key))]
+    missing = [key for key in required if not cfg.get(key) or "YOUR_" in str(cfg.get(key)) or "PASTE_" in str(cfg.get(key))]
     if missing:
         raise RuntimeError("Complete config.json fields: " + ", ".join(missing))
     return cfg
