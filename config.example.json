@@ -1,0 +1,14 @@
+{
+  "supabase_url": "https://YOUR_PROJECT_REF.supabase.co",
+  "supabase_publishable_key": "sb_publishable_REPLACE_WITH_YOUR_PROJECT_KEY",
+  "relay_token": "SET_A_RANDOM_32_BYTE_OR_LONGER_TOKEN",
+  "bridge_token": "GENERATE_LOCALLY_DURING_SETUP",
+  "device_id": "GENERATE_LOCALLY_DURING_SETUP",
+  "device_name": "My Termux device",
+  "workspace_root": "~/workspace",
+  "local_host": "127.0.0.1",
+  "local_port": 8765,
+  "poll_interval_seconds": 4,
+  "allow_exec": false,
+  "allowed_executables": []
+}
